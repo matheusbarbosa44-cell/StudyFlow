@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyFlow | Área de estudos</title>
+  <link rel="icon" href="assets/logo-studyflow.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
+</head>
+<body data-page="estudos">
+<header class="topbar app-topbar">
+  <a class="brand" href="index.html"><img src="assets/logo-studyflow.svg" alt="" class="brand-icon"><span>Study<span class="brand-yellow">Flow</span></span></a>
+  <nav class="main-nav"><a href="painel.html">Painel do aluno</a><a class="active" href="estudos.html">Área de estudos</a></nav>
+  <div class="user-area"><span class="user-avatar" id="avatar-initial">A</span><span id="header-user">Aluno demonstração</span><a class="logout-link" href="index.html" id="logout">Sair</a></div>
+</header>
+<main class="page-container">
+  <section class="study-banner"><span class="eyebrow light">APRENDA NO SEU RITMO</span><h1>Área de estudos</h1><p>Pesquise uma matéria e acesse atividades, PDFs e exercícios.</p></section>
+  <section class="study-layout" id="materias">
+    <div class="content-card disciplines-card">
+      <div class="card-heading"><div><span class="mini-label">15 DISCIPLINAS SIMULADAS</span><h2>Matérias cadastradas</h2></div></div>
+      <label class="search-label" for="subject-search">Pesquisar matéria cadastrada</label>
+      <input id="subject-search" type="search" placeholder="Digite: Matemática, Português...">
+      <p class="muted" id="search-feedback" aria-live="polite">Exibindo todas as matérias disponíveis.</p>
+      <div class="subject-grid" id="subject-grid">
+        <button class="subject-button selected" data-subject="Matemática">＋ <span>Matemática</span></button>
+        <button class="subject-button" data-subject="Português">Aa <span>Português</span></button>
+        <button class="subject-button" data-subject="Redação">✎ <span>Redação</span></button>
+        <button class="subject-button" data-subject="Literatura">▤ <span>Literatura</span></button>
+        <button class="subject-button" data-subject="História">◷ <span>História</span></button>
+        <button class="subject-button" data-subject="Geografia">◎ <span>Geografia</span></button>
+        <button class="subject-button" data-subject="Filosofia">◇ <span>Filosofia</span></button>
+        <button class="subject-button" data-subject="Sociologia">◉ <span>Sociologia</span></button>
+        <button class="subject-button" data-subject="Biologia">♧ <span>Biologia</span></button>
+        <button class="subject-button" data-subject="Química">⚗ <span>Química</span></button>
+        <button class="subject-button" data-subject="Física">⌁ <span>Física</span></button>
+        <button class="subject-button" data-subject="Inglês">EN <span>Inglês</span></button>
+        <button class="subject-button" data-subject="Espanhol">ES <span>Espanhol</span></button>
+        <button class="subject-button" data-subject="Artes">✧ <span>Artes</span></button>
+        <button class="subject-button" data-subject="Educação Física">⚑ <span>Educação Física</span></button>
+      </div>
+    </div>
+    <aside class="content-card selected-subject-card">
+      <span class="mini-label">MATÉRIA SELECIONADA</span><h2 id="selected-subject-title">Matemática</h2>
+      <p class="muted" id="subject-description">Conteúdos simulados disponíveis para praticar.</p>
+      <div class="resource-list" id="resource-list"></div>
+    </aside>
+  </section>
+  <section class="content-card exercise-card" id="exercises">
+    <div class="card-heading"><div><span class="mini-label">PRATIQUE AGORA</span><h2>Exercícios rápidos</h2></div></div>
+    <div id="quiz-content"><p class="muted">Selecione Matemática ou Português para carregar os exercícios.</p></div>
+    <p id="quiz-result" class="form-message" aria-live="polite"></p>
+  </section>
+</main>
+<footer class="footer"><span>StudyFlow</span> · Estudo que flui naturalmente.</footer>
+</body></html>
